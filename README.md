@@ -53,7 +53,7 @@ Cite
 - https://t.me/Black_R00T
 
 ```
-$ git clone https://github.com/sslab-gatech/avpass
+$ git clone https://github.com/BlackHisoka/avpass
 
 $ cd avpass
 
